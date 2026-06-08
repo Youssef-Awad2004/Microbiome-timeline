@@ -1,0 +1,14 @@
+Drop your images in this folder.
+Reference them in index.html as: src="images/your-file.jpg"
+
+Suggested filenames:
+  hero-bacteria.jpg
+  microbiome-types.png
+  disease-detection.png
+  personalized-medicine.png
+  gut-brain-axis.png
+  data-challenges.png
+  contrastive-learning.png
+  transfer-learning.png
+  results-chart.png
+  atlas-screenshot.png
