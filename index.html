@@ -8,9 +8,9 @@
 </head>
 <body>
 
-  <!-- ════════════════════════════════════
+  <!-- ═══════════════════════════════════════════════
        SECTION 0 — HERO
-  ═════════════════════════════════════ -->
+  ════════════════════════════════════════════════ -->
   <section class="panel" id="hero">
     <div class="panel-inner hero-inner">
       <div class="hero-text">
@@ -26,18 +26,18 @@
         <a href="#what-is" class="cta-btn">Begin the Journey ↓</a>
       </div>
       <div class="hero-visual">
-        <!-- IMAGE PLACEHOLDER: hero microbiome illustration -->
+        <!-- IMAGE PLACEHOLDER: hero full-bleed microbiome illustration or microscope photo -->
         <div class="img-placeholder hero-img">
-          <span class="ph-label">Hero Image<br/><small>Colorful microscope image of gut bacteria<br/>or abstract microbiome network<br/>~800×700px</small></span>
+          <span class="ph-label">Hero Image<br/><small>Recommended: colorful microscope image of gut bacteria<br/>or abstract microbiome network illustration<br/>Size: ~800×700px</small></span>
         </div>
       </div>
     </div>
     <div class="scroll-hint">scroll to explore</div>
   </section>
 
-  <!-- ════════════════════════════════════
+  <!-- ═══════════════════════════════════════════════
        SECTION 1 — WHAT IS THE MICROBIOME?
-  ═════════════════════════════════════ -->
+  ════════════════════════════════════════════════ -->
   <section class="panel" id="what-is">
     <div class="panel-inner split-left">
       <div class="content-block">
@@ -73,17 +73,17 @@
         </div>
       </div>
       <div class="image-col">
-        <!-- IMAGE PLACEHOLDER: microbiome types infographic -->
+        <!-- IMAGE PLACEHOLDER: diagram or illustration of microbiome types -->
         <div class="img-placeholder">
-          <span class="ph-label">Microbiome Types Diagram<br/><small>Illustrated icons for each microbe type<br/>~560×480px</small></span>
+          <span class="ph-label">Microbiome Types Diagram<br/><small>Bacteria / Viruses / Archaea / Fungi / Parasites<br/>Infographic or illustrated icons<br/>Size: ~560×480px</small></span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════
+  <!-- ═══════════════════════════════════════════════
        SECTION 2 — WHY WE CARE
-  ═════════════════════════════════════ -->
+  ════════════════════════════════════════════════ -->
   <section class="panel panel-dark" id="why-care">
     <div class="panel-inner">
       <div class="centered-intro">
@@ -99,44 +99,48 @@
           <div class="care-icon">🔍</div>
           <h3>Early Disease Detection</h3>
           <p>Dysbiosis — an imbalanced microbiome — is linked to IBD, type-2 diabetes, and certain cancers before symptoms appear.</p>
+          <!-- IMAGE PLACEHOLDER: small icon or chart for disease detection -->
           <div class="img-placeholder card-img">
-            <span class="ph-label">Disease detection illustration<br/><small>~300×160px</small></span>
+            <span class="ph-label">Disease detection illustration<br/><small>~300×180px</small></span>
           </div>
         </div>
         <div class="care-card">
           <div class="care-icon">💊</div>
           <h3>Personalized Medicine</h3>
           <p>Tracking individual microbiome trajectories helps tailor treatments and monitor how patients respond over time.</p>
+          <!-- IMAGE PLACEHOLDER: small illustration of personalized treatment -->
           <div class="img-placeholder card-img">
-            <span class="ph-label">Personalized medicine visual<br/><small>~300×160px</small></span>
+            <span class="ph-label">Personalized medicine visual<br/><small>~300×180px</small></span>
           </div>
         </div>
         <div class="care-card">
           <div class="care-icon">🧠</div>
           <h3>Gut–Brain Axis</h3>
           <p>The microbiome communicates directly with the brain via the vagus nerve, influencing anxiety, depression, and cognition.</p>
+          <!-- IMAGE PLACEHOLDER: gut-brain connection diagram -->
           <div class="img-placeholder card-img">
-            <span class="ph-label">Gut-brain axis diagram<br/><small>~300×160px</small></span>
+            <span class="ph-label">Gut-brain axis diagram<br/><small>~300×180px</small></span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════
+  <!-- ═══════════════════════════════════════════════
        SECTION 3 — DATA CHALLENGES
-  ═════════════════════════════════════ -->
+  ════════════════════════════════════════════════ -->
   <section class="panel" id="challenges">
     <div class="panel-inner split-right">
       <div class="image-col">
+        <!-- IMAGE PLACEHOLDER: abstract data visualization / sparse matrix illustration -->
         <div class="img-placeholder tall-img">
-          <span class="ph-label">Data Challenges Visualization<br/><small>Sparse matrix or abstract data grid<br/>~520×560px</small></span>
+          <span class="ph-label">Data Challenges Visualization<br/><small>Sparse matrix, scatter plot,<br/>or abstract data grid illustration<br/>Size: ~520×560px</small></span>
         </div>
       </div>
       <div class="content-block">
         <span class="section-tag">03 / The Problem</span>
         <h2>Why This Data<br/>Is Hard</h2>
-        <p>Microbiome datasets have properties that break standard ML pipelines.</p>
+        <p>Microbiome datasets have a unique set of properties that make standard machine learning approaches fail.</p>
         <div class="challenge-list">
           <div class="challenge-item">
             <div class="chall-badge">70–90%</div>
@@ -149,21 +153,21 @@
             <div class="chall-badge">1000s</div>
             <div>
               <strong>High-Dimensional</strong>
-              <p>Thousands of taxa tracked across very few patient samples.</p>
+              <p>Thousands of microbial taxa tracked across very few patient samples — a classic curse of dimensionality.</p>
             </div>
           </div>
           <div class="challenge-item">
             <div class="chall-badge">%</div>
             <div>
               <strong>Compositional</strong>
-              <p>Relative counts, not absolute — direct comparisons are tricky.</p>
+              <p>Values are relative counts, not absolute, making direct comparisons across samples tricky.</p>
             </div>
           </div>
           <div class="challenge-item">
             <div class="chall-badge">$$$</div>
             <div>
               <strong>Label Scarcity</strong>
-              <p>Clinical annotation is expensive — most samples have no disease label.</p>
+              <p>Clinical annotation is expensive — most samples have no ground-truth disease label.</p>
             </div>
           </div>
         </div>
@@ -171,347 +175,71 @@
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════════════════════
-       ▓▓▓  APPROACH 1: ABUNDANCE-ONLY CLASSIFICATION  ▓▓▓
-  ═════════════════════════════════════════════════════════ -->
-
-  <!-- A1-a: Approach Overview -->
-  <section class="panel approach-header approach-1-bg" id="approach1-intro">
-    <div class="panel-inner">
-      <div class="approach-title-block">
-        <span class="approach-pill">Approach 1 of 3</span>
-        <h2 class="approach-h2">Abundance-Only<br/>Classification</h2>
-        <p class="approach-tagline">
-          Using raw microbial abundance profiles — exactly as measured — to classify disease state.
-          No metadata, no transfer. A rigorous baseline built on the data itself.
-        </p>
-      </div>
-      <div class="approach-overview-grid">
-        <div class="ao-card">
-          <span class="ao-icon">📊</span>
-          <strong>Input</strong>
-          <p>Raw species abundance counts from the IBDMDB cohort</p>
-        </div>
-        <div class="ao-card">
-          <span class="ao-icon">🧩</span>
-          <strong>Model</strong>
-          <p>TS2Vec encoder pre-trained with contrastive learning on time-series</p>
-        </div>
-        <div class="ao-card">
-          <span class="ao-icon">🎯</span>
-          <strong>Task</strong>
-          <p>3-class classification: Crohn's Disease · Ulcerative Colitis · non-IBD</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- A1-b: How It Works -->
-  <section class="panel" id="approach1-how">
-    <div class="panel-inner split-left">
-      <div class="content-block">
-        <span class="section-tag approach-tag-1">Approach 1 / How It Works</span>
-        <h2>Learning from<br/>Raw Abundance</h2>
-        <p>
-          The IBDMDB dataset contains longitudinal microbiome profiles from
-          patients tracked over multiple visits. For each patient, a time-series
-          matrix is constructed from species abundance values alone.
-        </p>
-        <div class="how-steps">
-          <div class="how-step">
-            <div class="how-num a1-num">1</div>
-            <div>
-              <strong>Build patient matrices</strong>
-              <p>Each patient becomes an <code>N visits × 302 taxa</code> matrix.
-              Visit counts vary: 8, 14, or 22 visits.</p>
-            </div>
-          </div>
-          <div class="how-step">
-            <div class="how-num a1-num">2</div>
-            <div>
-              <strong>Encode with TS2Vec</strong>
-              <p>The encoder learns temporal representations across visits using
-              contrastive objectives — no disease labels required at this stage.</p>
-            </div>
-          </div>
-          <div class="how-step">
-            <div class="how-num a1-num">3</div>
-            <div>
-              <strong>Classify</strong>
-              <p>A fine-tuned 3-class head maps the embeddings to CD / UC / non-IBD
-              using supervised contrastive loss (SupCon).</p>
-            </div>
-          </div>
-        </div>
-        <div class="data-dim-row">
-          <span class="dim-chip">8 visits × 302</span>
-          <span class="dim-chip">14 visits × 302</span>
-          <span class="dim-chip">22 visits × 302</span>
-        </div>
-      </div>
-      <div class="image-col">
-        <!-- IMAGE PLACEHOLDER: TS2Vec pipeline or abundance matrix heatmap -->
-        <div class="img-placeholder">
-          <span class="ph-label">Abundance-Only Pipeline Diagram<br/><small>Patient matrix → TS2Vec encoder → 3-class head<br/>Or: heatmap of abundance values<br/>~560×480px</small></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- A1-c: Results -->
-  <section class="panel panel-dark" id="approach1-results">
+  <!-- ═══════════════════════════════════════════════
+       SECTION 4 — CONTRASTIVE LEARNING
+  ════════════════════════════════════════════════ -->
+  <section class="panel panel-accent" id="method">
     <div class="panel-inner">
       <div class="centered-intro">
-        <span class="section-tag light approach-tag-1-light">Approach 1 / Results</span>
-        <h2>Abundance-Only Results</h2>
+        <span class="section-tag light">04 / The Approach</span>
+        <h2>Contrastive Learning</h2>
         <p class="lead light-lead">
-          The baseline establishes a strong floor — pure abundance data
-          carries real signal for IBD classification.
+          Pull similar samples together. Push dissimilar ones apart. Let the model
+          learn <em>what makes patients alike</em> — without labels.
         </p>
       </div>
-      <div class="results-trio">
-        <div class="result-big a1-accent">
-          <span class="rb-num">64.9%</span>
-          <span class="rb-label">Balanced Accuracy</span>
-          <span class="rb-sub">Primary metric — accounts for class imbalance</span>
-        </div>
-        <div class="result-big">
-          <span class="rb-num">8×302</span>
-          <span class="rb-label">Best Visit Window</span>
-          <span class="rb-sub">8-visit patients yielded most stable embeddings</span>
-        </div>
-        <div class="result-big">
-          <span class="rb-num">50</span>
-          <span class="rb-label">CV Rounds</span>
-          <span class="rb-sub">Validated over 50 cross-validation rounds</span>
-        </div>
-      </div>
-      <div class="results-chart-area">
-        <!-- IMAGE PLACEHOLDER: confusion matrix or per-class accuracy bars for approach 1 -->
-        <div class="img-placeholder results-img">
-          <span class="ph-label">Approach 1 Results Chart<br/><small>Confusion matrix (CD / UC / non-IBD) or per-class bar chart<br/>~800×280px</small></span>
-        </div>
-      </div>
-      <div class="insight-box">
-        <span class="insight-icon">💡</span>
-        <p>
-          Abundance-only classification proves that microbial composition alone
-          contains diagnostically relevant signal — even before adding clinical
-          metadata or cross-dataset transfer.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════════════════════════════════════════════════
-       ▓▓▓  APPROACH 2: METADATA-ENHANCED CLASSIFICATION  ▓▓▓
-  ═════════════════════════════════════════════════════════ -->
-
-  <!-- A2-a: Approach Overview -->
-  <section class="panel approach-header approach-2-bg" id="approach2-intro">
-    <div class="panel-inner">
-      <div class="approach-title-block">
-        <span class="approach-pill">Approach 2 of 3</span>
-        <h2 class="approach-h2">Metadata-Enhanced<br/>Classification</h2>
-        <p class="approach-tagline">
-          What happens when we give the model clinical context?
-          Enriching abundance embeddings with patient metadata unlocks
-          a richer, more discriminative feature space.
-        </p>
-      </div>
-      <div class="approach-overview-grid">
-        <div class="ao-card">
-          <span class="ao-icon">🔗</span>
-          <strong>Input</strong>
-          <p>Abundance embeddings + clinical metadata (age, diagnosis history, medications…)</p>
-        </div>
-        <div class="ao-card">
-          <span class="ao-icon">📐</span>
-          <strong>Dimensions</strong>
-          <p>1,868-dimensional combined feature vector per patient</p>
-        </div>
-        <div class="ao-card">
-          <span class="ao-icon">📈</span>
-          <strong>Hypothesis</strong>
-          <p>Clinical context resolves cases where raw abundance is ambiguous</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- A2-b: How It Works -->
-  <section class="panel" id="approach2-how">
-    <div class="panel-inner split-right">
-      <div class="image-col">
-        <!-- IMAGE PLACEHOLDER: metadata fusion diagram -->
-        <div class="img-placeholder tall-img">
-          <span class="ph-label">Metadata Fusion Diagram<br/><small>Two streams merging: abundance embedding + metadata vector<br/>Concatenation into 1,868-dim combined vector<br/>~520×560px</small></span>
-        </div>
-      </div>
-      <div class="content-block">
-        <span class="section-tag approach-tag-2">Approach 2 / How It Works</span>
-        <h2>Abundance + Context<br/>= Richer Signal</h2>
-        <p>
-          Patient metadata is concatenated directly with the learned abundance
-          embeddings, creating a combined representation that the classifier can
-          draw on during training and inference.
-        </p>
-        <div class="how-steps">
-          <div class="how-step">
-            <div class="how-num a2-num">1</div>
-            <div>
-              <strong>Extract abundance embeddings</strong>
-              <p>Same TS2Vec encoder as Approach 1 — the learned representations
-              are frozen and reused.</p>
-            </div>
-          </div>
-          <div class="how-step">
-            <div class="how-num a2-num">2</div>
-            <div>
-              <strong>Prepare metadata features</strong>
-              <p>Clinical variables are normalized and encoded. Examples: age,
-              BMI, diagnosis duration, treatment regimen, lab markers.</p>
-            </div>
-          </div>
-          <div class="how-step">
-            <div class="how-num a2-num">3</div>
-            <div>
-              <strong>Concatenate &amp; classify</strong>
-              <p>Abundance embedding + metadata vector → 1,868-dim input →
-              3-class fine-tuned classification head.</p>
-            </div>
+      <div class="method-layout">
+        <div class="method-diagram-col">
+          <!-- IMAGE PLACEHOLDER: contrastive learning diagram -->
+          <div class="img-placeholder method-img">
+            <span class="ph-label">Contrastive Learning Diagram<br/><small>Positive/negative pairs,<br/>embedding space visualization<br/>Size: ~500×420px</small></span>
           </div>
         </div>
-        <div class="fusion-equation">
-          <span class="feq-part">Abundance Embedding</span>
-          <span class="feq-op">⊕</span>
-          <span class="feq-part">Metadata</span>
-          <span class="feq-op">=</span>
-          <span class="feq-result">1,868 dims</span>
+        <div class="method-steps-col">
+          <div class="method-step">
+            <div class="step-num">1</div>
+            <div>
+              <strong>Patient Anchor</strong>
+              <p>An anchor patient's time-series is compared to positive pairs (same patient, different visits) using NT-Xent loss.</p>
+            </div>
+          </div>
+          <div class="method-step">
+            <div class="step-num">2</div>
+            <div>
+              <strong>Label Anchor (TS2Vec)</strong>
+              <p>Contrastive learning with supervision — positives share the same diagnosis. Uses SupCon Loss.</p>
+            </div>
+          </div>
+          <div class="method-step">
+            <div class="step-num">3</div>
+            <div>
+              <strong>Ensemble</strong>
+              <p>Both loss signals are combined. A 3-class classification head (CD / UC / non-IBD) is fine-tuned on top of the learned embeddings.</p>
+            </div>
+          </div>
+          <div class="loss-pills">
+            <span class="pill">LOSS 1 · NT-Xent</span>
+            <span class="pill">LOSS 2 · SupCon</span>
+            <span class="pill">ENSEMBLE</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- A2-c: Results -->
-  <section class="panel panel-dark" id="approach2-results">
-    <div class="panel-inner">
-      <div class="centered-intro">
-        <span class="section-tag light approach-tag-2-light">Approach 2 / Results</span>
-        <h2>Metadata-Enhanced Results</h2>
-        <p class="lead light-lead">
-          Adding clinical context meaningfully improves classification —
-          especially for cases where microbiome profiles overlap between
-          CD and UC patients.
-        </p>
-      </div>
-      <div class="results-trio">
-        <div class="result-big a2-accent">
-          <span class="rb-num">0.72</span>
-          <span class="rb-label">Macro-F1 Score</span>
-          <span class="rb-sub">Balanced across all three classes</span>
-        </div>
-        <div class="result-big a2-accent">
-          <span class="rb-num">0.90</span>
-          <span class="rb-label">AUC-ROC</span>
-          <span class="rb-sub">Strong discriminative ability</span>
-        </div>
-        <div class="result-big">
-          <span class="rb-num">1,868</span>
-          <span class="rb-label">Feature Dims</span>
-          <span class="rb-sub">Combined representation space</span>
-        </div>
-      </div>
-      <div class="results-chart-area">
-        <!-- IMAGE PLACEHOLDER: ROC curve or comparison bars for approach 2 -->
-        <div class="img-placeholder results-img">
-          <span class="ph-label">Approach 2 Results Chart<br/><small>ROC curve (one per class) or Accuracy/AUC/F1 grouped bar chart<br/>~800×280px</small></span>
-        </div>
-      </div>
-      <div class="insight-box insight-2">
-        <span class="insight-icon">💡</span>
-        <p>
-          Metadata-enhanced classification achieves the highest AUC-ROC (0.90),
-          confirming that clinical context provides complementary signal to raw
-          microbial abundance — particularly for distinguishing CD from UC.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════════════════════════════════════════════════
-       ▓▓▓  APPROACH 3: TRANSFER LEARNING CLASSIFICATION  ▓▓▓
-  ═════════════════════════════════════════════════════════ -->
-
-  <!-- A3-a: Approach Overview -->
-  <section class="panel approach-header approach-3-bg" id="approach3-intro">
-    <div class="panel-inner">
-      <div class="approach-title-block">
-        <span class="approach-pill">Approach 3 of 3</span>
-        <h2 class="approach-h2">Transfer Learning<br/>Classification</h2>
-        <p class="approach-tagline">
-          Knowledge learned from one microbiome dataset crosses to another.
-          A pre-trained encoder adapts to a new cohort — reducing the need
-          for large labeled datasets.
-        </p>
-      </div>
-      <div class="approach-overview-grid">
-        <div class="ao-card">
-          <span class="ao-icon">🔁</span>
-          <strong>Source</strong>
-          <p>Pre-trained on a source microbiome dataset with contrastive objectives</p>
-        </div>
-        <div class="ao-card">
-          <span class="ao-icon">🎯</span>
-          <strong>Target</strong>
-          <p>Fine-tuned on the IBDMDB cohort with a lightweight classification head</p>
-        </div>
-        <div class="ao-card">
-          <span class="ao-icon">⚡</span>
-          <strong>Advantage</strong>
-          <p>Works even when variable input dimensions would otherwise make models incompatible</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- A3-b: How It Works -->
-  <section class="panel" id="approach3-how">
+  <!-- ═══════════════════════════════════════════════
+       SECTION 5 — TRANSFER LEARNING
+  ════════════════════════════════════════════════ -->
+  <section class="panel" id="transfer">
     <div class="panel-inner split-left">
       <div class="content-block">
-        <span class="section-tag approach-tag-3">Approach 3 / How It Works</span>
+        <span class="section-tag">05 / Transfer Learning</span>
         <h2>Knowledge That<br/>Travels</h2>
         <p>
-          Microbiome datasets across cohorts differ in the number of taxa
-          measured — making direct model reuse impossible. Transfer learning
-          solves this by operating in embedding space, not input space.
+          A model pre-trained on one microbiome dataset can transfer its learned
+          representations to a new dataset — even with a different number of features
+          (taxa).
         </p>
-        <div class="how-steps">
-          <div class="how-step">
-            <div class="how-num a3-num">1</div>
-            <div>
-              <strong>Variable dims → Fixed embedding</strong>
-              <p>Different visit counts (8, 14, 22) and taxa counts are
-              all mapped to a fixed 1,868-dimensional embedding space by the encoder.</p>
-            </div>
-          </div>
-          <div class="how-step">
-            <div class="how-num a3-num">2</div>
-            <div>
-              <strong>Fine-tune on IBDMDB</strong>
-              <p>The pre-trained encoder weights are adapted to the target cohort
-              with a small labeled set — preserving general microbiome representations.</p>
-            </div>
-          </div>
-          <div class="how-step">
-            <div class="how-num a3-num">3</div>
-            <div>
-              <strong>Classify with transferred knowledge</strong>
-              <p>The fine-tuned model classifies CD / UC / non-IBD using both
-              the transferred representations and task-specific fine-tuning.</p>
-            </div>
-          </div>
-        </div>
         <div class="transfer-flow">
           <div class="flow-box dim-box">
             <span class="flow-label">Variable Dims</span>
@@ -525,163 +253,105 @@
           <div class="flow-arrow">→</div>
           <div class="flow-box out-box">
             <span class="flow-label">Fixed Dims</span>
-            <span class="flow-sub">1,868 dims</span>
+            <span class="flow-sub">1,868 embedding dims</span>
             <div class="flow-examples">
-              <span>Compatible ✓</span>
+              <span>Compatible input</span>
             </div>
           </div>
         </div>
+        <p class="footnote">
+          Fine-tuning on IBDMDB cohort data — longitudinal microbiome profiles from
+          patients with Crohn's disease, ulcerative colitis, and healthy controls.
+        </p>
       </div>
       <div class="image-col">
         <!-- IMAGE PLACEHOLDER: transfer learning architecture diagram -->
         <div class="img-placeholder">
-          <span class="ph-label">Transfer Learning Architecture<br/><small>Pre-trained network + fine-tuning arrows<br/>Variable→fixed dims illustration<br/>~560×500px</small></span>
+          <span class="ph-label">Transfer Learning Architecture<br/><small>Pre-trained network diagram with<br/>fine-tuning arrows, variable→fixed dims<br/>Size: ~560×480px</small></span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- A3-c: Results -->
-  <section class="panel panel-dark" id="approach3-results">
+  <!-- ═══════════════════════════════════════════════
+       SECTION 6 — RESULTS
+  ════════════════════════════════════════════════ -->
+  <section class="panel panel-dark" id="results">
     <div class="panel-inner">
       <div class="centered-intro">
-        <span class="section-tag light approach-tag-3-light">Approach 3 / Results</span>
-        <h2>Transfer Learning Results</h2>
+        <span class="section-tag light">06 / Results</span>
+        <h2>What We Achieved</h2>
         <p class="lead light-lead">
-          Transfer learning won in every single cross-validation round —
-          40 out of 40 — against the abundance-only baseline.
+          Transfer learning consistently outperformed abundance-only baselines,
+          validated across 50 cross-validation rounds.
         </p>
       </div>
-      <div class="results-trio">
-        <div class="result-big a3-accent">
-          <span class="rb-num">40/40</span>
-          <span class="rb-label">Win Rate</span>
-          <span class="rb-sub">Beat baseline in every CV round</span>
+      <div class="results-grid">
+        <div class="result-stat">
+          <span class="r-num">64.9%</span>
+          <span class="r-label">Balanced Accuracy</span>
+          <span class="r-sub">Abundance-only classification</span>
         </div>
-        <div class="result-big a3-accent">
-          <span class="rb-num">0.90</span>
-          <span class="rb-label">AUC-ROC</span>
-          <span class="rb-sub">Best overall discriminative performance</span>
+        <div class="result-stat accent-stat">
+          <span class="r-num">0.90</span>
+          <span class="r-label">AUC-ROC</span>
+          <span class="r-sub">Transfer learning model</span>
         </div>
-        <div class="result-big">
-          <span class="rb-num">↑ Acc</span>
-          <span class="rb-label">vs. Baseline</span>
-          <span class="rb-sub">Consistent improvement across all metrics</span>
+        <div class="result-stat">
+          <span class="r-num">0.72</span>
+          <span class="r-label">Macro-F1</span>
+          <span class="r-sub">Metadata-enhanced classification</span>
+        </div>
+        <div class="result-stat">
+          <span class="r-num">40/40</span>
+          <span class="r-label">Win Rate</span>
+          <span class="r-sub">vs. baseline across CV rounds</span>
+        </div>
+        <div class="result-stat">
+          <span class="r-num">50</span>
+          <span class="r-label">CV Rounds</span>
+          <span class="r-sub">Rigorous cross-validation</span>
         </div>
       </div>
       <div class="results-chart-area">
-        <!-- IMAGE PLACEHOLDER: transfer vs baseline comparison chart -->
+        <!-- IMAGE PLACEHOLDER: bar chart comparing baseline vs transfer learning -->
         <div class="img-placeholder results-img">
-          <span class="ph-label">Transfer Learning vs Baseline Chart<br/><small>Side-by-side bars: Accuracy · AUC · F1 — Baseline vs Transfer<br/>~800×280px</small></span>
+          <span class="ph-label">Results Comparison Chart<br/><small>Bar chart: Baseline vs Transfer Learning<br/>Metrics: Accuracy, AUC, F1<br/>Size: ~800×300px</small></span>
         </div>
-      </div>
-      <div class="insight-box insight-3">
-        <span class="insight-icon">💡</span>
-        <p>
-          Transfer learning demonstrates that microbiome representations are
-          generalizable across cohorts — a critical finding for building
-          clinical tools that work beyond single-dataset studies.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════════════════════════════
-       SECTION — HEAD-TO-HEAD COMPARISON
-  ═════════════════════════════════════ -->
-  <section class="panel" id="comparison">
-    <div class="panel-inner">
-      <div class="centered-intro-light">
-        <span class="section-tag">Final / Compare</span>
-        <h2>Three Approaches,<br/>Head-to-Head</h2>
-        <p class="lead">
-          Each approach builds on the previous — abundance provides the foundation,
-          metadata adds clinical context, transfer learning extends reach.
-        </p>
-      </div>
-      <div class="compare-table-wrap">
-        <table class="compare-table">
-          <thead>
-            <tr>
-              <th>Metric</th>
-              <th class="col-a1">Abundance-Only</th>
-              <th class="col-a2">Metadata-Enhanced</th>
-              <th class="col-a3">Transfer Learning</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Balanced Accuracy</td>
-              <td class="col-a1"><span class="tc-val">64.9%</span></td>
-              <td class="col-a2"><span class="tc-val">—</span></td>
-              <td class="col-a3"><span class="tc-val tc-best">Best ↑</span></td>
-            </tr>
-            <tr>
-              <td>AUC-ROC</td>
-              <td class="col-a1"><span class="tc-val">Baseline</span></td>
-              <td class="col-a2"><span class="tc-val tc-best">0.90 ✓</span></td>
-              <td class="col-a3"><span class="tc-val tc-best">0.90 ✓</span></td>
-            </tr>
-            <tr>
-              <td>Macro-F1</td>
-              <td class="col-a1"><span class="tc-val">Baseline</span></td>
-              <td class="col-a2"><span class="tc-val tc-best">0.72 ✓</span></td>
-              <td class="col-a3"><span class="tc-val">Improved</span></td>
-            </tr>
-            <tr>
-              <td>CV Win Rate</td>
-              <td class="col-a1"><span class="tc-val">—</span></td>
-              <td class="col-a2"><span class="tc-val">—</span></td>
-              <td class="col-a3"><span class="tc-val tc-best">40/40 ✓</span></td>
-            </tr>
-            <tr>
-              <td>Requires Metadata</td>
-              <td class="col-a1"><span class="tc-val tc-no">No</span></td>
-              <td class="col-a2"><span class="tc-val tc-yes">Yes</span></td>
-              <td class="col-a3"><span class="tc-val tc-no">No</span></td>
-            </tr>
-            <tr>
-              <td>Cross-cohort Ready</td>
-              <td class="col-a1"><span class="tc-val tc-no">No</span></td>
-              <td class="col-a2"><span class="tc-val tc-no">No</span></td>
-              <td class="col-a3"><span class="tc-val tc-yes">Yes ✓</span></td>
-            </tr>
-          </tbody>
-        </table>
       </div>
       <div class="paper-badge">
         <span class="badge-icon">📄</span>
-        <span>Paper Accepted · CUFE-STEP 2026</span>
+        <span>Paper Accepted! · CUFE-STEP 2026</span>
       </div>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════
-       SECTION — ATLAS PLATFORM
-  ═════════════════════════════════════ -->
+  <!-- ═══════════════════════════════════════════════
+       SECTION 7 — ATLAS PLATFORM
+  ════════════════════════════════════════════════ -->
   <section class="panel panel-accent" id="atlas">
     <div class="panel-inner split-right">
       <div class="image-col">
         <!-- IMAGE PLACEHOLDER: Atlas platform screenshot or UI mockup -->
         <div class="img-placeholder tall-img">
-          <span class="ph-label">Atlas Platform Screenshot<br/><small>UI mockup or actual dashboard screenshot<br/>~540×560px</small></span>
+          <span class="ph-label">Atlas Platform Screenshot<br/><small>UI mockup or actual screenshot<br/>of the analysis dashboard<br/>Size: ~540×560px</small></span>
         </div>
       </div>
       <div class="content-block">
-        <span class="section-tag">The Product</span>
+        <span class="section-tag">07 / The Product</span>
         <h2>Atlas</h2>
         <p class="lead">AI-Powered Platform for Microbiome Analysis</p>
         <p>
-          Atlas brings all three approaches together in a unified, user-friendly
-          platform — enabling researchers to run end-to-end microbiome analysis
-          without requiring ML expertise.
+          Atlas enables researchers to perform end-to-end microbiome analysis
+          through a unified, user-friendly platform — without requiring advanced
+          machine learning expertise.
         </p>
         <ul class="feature-list">
           <li>Upload longitudinal microbiome profiles</li>
-          <li>Choose your approach: abundance · metadata · transfer</li>
           <li>Automated contrastive embedding extraction</li>
           <li>Disease classification: CD · UC · non-IBD</li>
           <li>Patient trajectory visualization</li>
+          <li>No ML expertise required</li>
         </ul>
         <div class="team-block">
           <p class="team-label">Team</p>
@@ -692,7 +362,9 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════ -->
   <footer class="site-footer">
     <div class="footer-inner">
       <p class="footer-title">Contrastive Learning for Time-Series Microbiome Analysis</p>
